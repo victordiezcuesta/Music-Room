@@ -1,23 +1,15 @@
+
 {
   "name": "music-room",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "directories": {
-    "doc": "docs"
-  },
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/victordiezcuesta/Music-Room.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/victordiezcuesta/Music-Room/issues"
-  },
-  "homepage": "https://github.com/victordiezcuesta/Music-Room#readme"
+    "mobile:start": "npm run start --workspace=mobile",
+    "mobile:android": "npm run android --workspace=mobile",
+    "mobile:lint": "npm run lint --workspace=mobile"
+  }
 }
